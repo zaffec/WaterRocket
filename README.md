@@ -46,3 +46,36 @@ Built to use the less components possible and easy to assemble, it holds only 9 
 - 1 90° PVC connector (see BOM), glued to the 2 pipes
 - 1 bicycle tire valve, to stick in the pvc tubing
 
+# Assembly
+
+## Base Assembly
+
+**Read once before doing the whole assembly please**
+
+1. Verify that you everything
+2. Take the base and one of the "retainers" and align the bottom hole of the "retainer" with the holes of the base so that the round part of the "retainer" faces to the middle 
+IMAGE1
+
+2. Push one of the pins through the holes to secure the whole mechanism. 
+3. Repeat the process for the other side, at the end it should look something like this
+IMAGE 2
+4. Take the PVC pipe and cut it into two pieces, of 20 and 30 cm approximately
+5. Drill a hole of the size of your valve in your PVC cap
+6. Cut out the valve but keep a few mm of rubber around it.
+7. Glue the valve to the PVC cap so that the rubber is inside of the cap and the valve poking out  it
+8. Glue the cap to one of the ends of the 30cm PVC tube.
+9. Insert the it into the big hole of the 3d printed base
+10. Take the 90° PVC joint and put some PVC glue on the inner borders of one side
+11. Place it on the 3d printed base and insert the tube into the glue covered side
+12. Put some PVC glue on the other inner border of the 90° PVC joint
+13. Insert the 20cm tube into the joint
+14. Test fit the bottle on the tube and the retainers.
+15. Mark on the tube where the neck of the bottle ends.
+12. Cut some rubber of the remaining tire and glue it higher than the marking on the PVC tube. This will be used as seal.
+13. Test fit the bottle again, if its loose, repeat the process until not
+
+##Rocket Assembly
+
+
+
+There aren't any known issues for the moment. 
