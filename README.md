@@ -88,3 +88,16 @@ It should look something like that :
 There aren't any known issues for the moment. 
 
 
+#Launching
+
+**ELEMENTS UNDER PRESSURE CAN EXPLODE AND ARE GENERALLY DANGEROUS**
+
+1. Fill the rocket with a third of water and insert it on the launch mechanism. 
+2. Attach a string to the pin, there is a hole for this. 
+3. Close the "retainers" and insert the pin in the holes of the pieces. 
+4. Make sure everything holds well together.
+5. Pressurise your bottle to max 40 psi
+6. Go to a safe distance
+7. Pull the string and the rocket should take off !
+
+HAVE FUN !!!
