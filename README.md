@@ -62,20 +62,24 @@ IMAGE 2
 4. Take the PVC pipe and cut it into two pieces, of 20 and 30 cm approximately
 5. Drill a hole of the size of your valve in your PVC cap
 6. Cut out the valve but keep a few mm of rubber around it.
+  
 7. Glue the valve to the PVC cap so that the rubber is inside of the cap and the valve poking out  it
 8. Glue the cap to one of the ends of the 30cm PVC tube.
-9. Insert the it into the big hole of the 3d printed base
-10. Take the 90° PVC joint and put some PVC glue on the inner borders of one side
-11. Place it on the 3d printed base and insert the tube into the glue covered side
-12. Put some PVC glue on the other inner border of the 90° PVC joint
-13. Insert the 20cm tube into the joint
-14. Test fit the bottle on the tube and the retainers.
-15. Mark on the tube where the neck of the bottle ends.
-12. Cut some rubber of the remaining tire and glue it higher than the marking on the PVC tube. This will be used as seal.
-13. Test fit the bottle again, if its loose, repeat the process until not
+10. Insert the it into the big hole of the 3d printed base
+11. Take the 90° PVC joint and put some PVC glue on the inner borders of one side
+12. Place it on the 3d printed base and insert the tube into the glue covered side
+13. Put some PVC glue on the other inner border of the 90° PVC joint
+14. Insert the 20cm tube into the joint
+15. Test fit the bottle on the tube and the retainers.
+16. Mark on the tube where the neck of the bottle ends.
+17. Cut some rubber of the remaining tire and glue it higher than the marking on the PVC tube. This will be used as seal
+18. Test fit the bottle again, if its loose, repeat the process until not
 
 ##Rocket Assembly
 
+1. Glue the fins to the rings, so that the large part goes with the thinner ring.
+2. insert the bottles into the rings.
+3. Glue them
 
 
 There aren't any known issues for the moment. 
